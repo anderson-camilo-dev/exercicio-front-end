@@ -1,0 +1,30 @@
+html {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  margin: 0;
+  background: #eceff5;
+  display: grid;
+  grid-template-columns: 10% 1fr;
+  height: 100%;
+}
+
+.nav{
+  background-color: #0f3c7e;
+  height: 100%;
+  margin: 0;
+}
+
+.conteudo{
+  height: auto;
+  background: #eceff5;
+  margin: 20px 40px;
+}
+
+.header {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 70% repeat(2,1fr);
+}
